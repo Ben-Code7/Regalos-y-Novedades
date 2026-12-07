@@ -1,2 +1,2 @@
 # Regalos-y-Novedades
-Pagina web
+Pagina web para promoción del negocio "Regalos y Novedades"
